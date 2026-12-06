@@ -373,7 +373,7 @@ def gerar_detalhes(caminho, df_pend):
 
     ws.auto_filter.ref = ws.dimensions
     ws.freeze_panes = "B2"
-    for col, w in zip("ABCDEFG", [32, 14, 20, 12, 9, 45, 70]):
+    for col, w in zip("ABCDEFG", [32, 17, 22, 14, 9, 45, 70]):
         ws.column_dimensions[col].width = w
 
     wb.active = 0
