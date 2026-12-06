@@ -1,0 +1,4 @@
+config.ini
+relatorios/
+__pycache__/
+*.xlsx
